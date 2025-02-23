@@ -1,1 +1,1 @@
-# Welcome to the Witches--Duel wiki!
+# Welcome to the Witches' Duel wiki!
