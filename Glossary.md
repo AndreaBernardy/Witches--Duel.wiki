@@ -1,4 +1,4 @@
-Any and all terminology 
+Any and all non-obvious terminology:
 
 ### Boss
 The character a player controls, comes in 4 elements.
