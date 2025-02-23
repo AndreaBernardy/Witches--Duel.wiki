@@ -13,7 +13,7 @@ Most spells activate on press, but some have unique behavior while the button is
 
 # List of Spells:
 
-### Crystal
+### Blood
 On press, 2 sets of 4 projectiles traveling in a double helix, aimed.
 Recharges after X seconds.
 
