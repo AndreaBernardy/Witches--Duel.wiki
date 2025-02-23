@@ -6,7 +6,7 @@ The effect of a perk is active for the entirety of the match, but may only work 
 
 Perks are named and themed after the 22 major arcana tarot cards.
 
-<img src="https://en.wikipedia.org/wiki/Major_Arcana#/media/File:Rider-Waite_Major_Arcana_full.png" width="300">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Rider-Waite_Major_Arcana_full.png" width="300">
 
 # List of Perks:
 
