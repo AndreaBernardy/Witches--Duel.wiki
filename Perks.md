@@ -65,10 +65,10 @@ TBD
 Regain 1 health as long as you haven't been hit for the past minute.
 
 ### The Moon
-Your projectiles are 20% faster.
+Your projectiles are 20% larger.
 
 ### The Sun
-Your projectiles are 20% larger.
+Your projectiles are 20% faster.
 
 ### Judgement
 TBD
