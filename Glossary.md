@@ -1,13 +1,11 @@
-# Glossary
-
-### Player
-The user playing the game, there are almost always 2 players.
+Any and all terminology 
 
 ### Boss
 The character a player controls, comes in 4 elements.
 
 ### Element
-The color of your boss and projectiles
+The color of your boss and projectiles.
+Fire (red), Water (blue), Air (yellow), and Earth (green)
 
 ### Abilities
 Refers to both spells and perks.
