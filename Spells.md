@@ -39,7 +39,7 @@ On press, 1 projectile appears and travels forwards, aimed.
 Recharges after X seconds.
 
 ### Magnet
-On press, 1 projectile travels in a straight line, on collision, the boss is quickly pulled towards it, taking no damage while moving, aimed.
+On press, 1 defensive projectile travels in a straight line, on collision with a wall or other defensive projectile, the caster is quickly pulled towards it, taking no damage while moving, aimed.
 Recharges after X seconds.
 
 ### Oil
