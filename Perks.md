@@ -8,7 +8,7 @@ Perks are named and themed after the 22 major arcana tarot cards.
 
 <img src="https://en.wikipedia.org/wiki/Major_Arcana#/media/File:Rider-Waite_Major_Arcana_full.png" width="300">
 
-# List of Perks
+# List of Perks:
 
 ### The Fool
 Start with 2 extra health, at the cost of 1 spell slot.
