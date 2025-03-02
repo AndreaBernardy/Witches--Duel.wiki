@@ -50,7 +50,7 @@ TBD
 TBD
 
 ### Death
-Deal double damage while at 1 health.
+50% chance to take no damage while at 1 health.
 
 ### Temperance
 Invincibility frames last 100% longer.
@@ -65,7 +65,7 @@ TBD
 Regain 1 health as long as you haven't been hit for the past minute.
 
 ### The Moon
-Your projectiles are 20% larger.
+Your projectiles are 20% slower.
 
 ### The Sun
 Your projectiles are 20% faster.
@@ -74,4 +74,4 @@ Your projectiles are 20% faster.
 TBD
 
 ### The World
-TBD
+Your projectiles are 1 size larger.
