@@ -10,68 +10,68 @@ Perks are named and themed after the 22 major arcana tarot cards.
 
 # List of Perks:
 
-### The Fool
+### 0. The Fool
 Start with 2 extra health, at the cost of 1 spell slot.
 
-### The Magician
+### I. The Magician
 Reduce spell cooldowns by 20%.
 
-### The High Priestess
+### II. The High Priestess
 TBD
 
-### The Empress
+### III. The Empress
 TBD
 
-### The Emperor
+### IV. The Emperor
 TBD
 
-### The Hierophant
+### V. The Hierophant
 TBD
 
-### The Lovers
+### VI. The Lovers
 Start with 1 extra health.
 
-### The Chariot
+### VII. The Chariot
 Reduce teleport cooldown by 80%.
 
-### Strength
+### VIII. Strength
 TBD
 
-### The Hermit
+### IX. The Hermit
 20% smaller hitbox.
 
-### Wheel of Fortune
+### X. Wheel of Fortune
 On hit, 50% chance to dodge, 50% chance to take double damage.
 
-### Justice
+### XI. Justice
 TBD
 
-### The Hanged Man
+### XII. The Hanged Man
 TBD
 
-### Death
+### XIII. Death
 50% chance to take no damage while at 1 health.
 
-### Temperance
+### XIV. Temperance
 Invincibility frames last 100% longer.
 
-### The Devil
+### XV. The Devil
 Deal double damage, at the cost of receiving double damage.
 
-### The Tower
+### XVI. The Tower
 TBD
 
-### The Star
+### XVII. The Star
 Regain 1 health as long as you haven't been hit for the past minute.
 
-### The Moon
+### XVIII. The Moon
 Your projectiles are 20% slower.
 
-### The Sun
+### XIX. The Sun
 Your projectiles are 20% faster.
 
-### Judgement
+### XX. Judgement
 TBD
 
-### The World
+### XXI. The World
 Your projectiles are 1 size larger.
